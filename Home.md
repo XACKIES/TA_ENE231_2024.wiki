@@ -1,6 +1,5 @@
 Welcome to the TA_ENE231_2024 wiki!
 
-
 # Simulation Setup
 
 1. ดาวน์โหลดและติดตั้ง GHDL และ GtkWave ใน [Software_Setup](https://github.com/XACKIES/TA_ENE231_2024/tree/main/Software_Setup)
@@ -14,7 +13,11 @@ Welcome to the TA_ENE231_2024 wiki!
 4. เปิด Control Panel และไปที่ System > Advanced system settings
 5. คลิก Environment Variables
 6. ในส่วนของ System Variables ค้นหาตัวแปร Path และคลิก Edit
-7. คลิก New และเพิ่มเส้นทางท่เีก็บ GHDL เช่น C:\cad\GDHL\bin
+7. คลิก New และเพิ่มเส้นทางที่เก็บ GHDL และ GtkWave เช่น  C:\[ตั่งชื่อไฟล์]\GDHL\bin  , C:\[ตั่งชื่อไฟล์]\GDHL\bin
+
+![Software_Setup_0](https://github.com/XACKIES/TA_ENE231_2024/blob/main/Doc/Software_Setup_0.png)
+
+
 8. กด OK เพื่อบันทึกการเปลี่ยนแปลง
 
 
@@ -34,3 +37,4 @@ Welcome to the TA_ENE231_2024 wiki!
 ![Software_Setup_4](https://github.com/XACKIES/TA_ENE231_2024/blob/main/Doc/Software_Setup_4.png)
 ![Software_Setup_5](https://github.com/XACKIES/TA_ENE231_2024/blob/main/Doc/Software_Setup_5.png)
 ![Software_Setup_6](https://github.com/XACKIES/TA_ENE231_2024/blob/main/Doc/Software_Setup_6.png)
+

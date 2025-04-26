@@ -13,7 +13,7 @@ Welcome to the TA_ENE231_2024 wiki!
 4. เปิด Control Panel และไปที่ System > Advanced system settings
 5. คลิก Environment Variables
 6. ในส่วนของ System Variables ค้นหาตัวแปร Path และคลิก Edit
-7. คลิก New และเพิ่มเส้นทางที่เก็บ GHDL และ GtkWave เช่น  C:\[ตั่งชื่อไฟล์]\GDHL\bin  , C:\[ตั่งชื่อไฟล์]\GDHL\bin
+7. คลิก New และเพิ่มเส้นทางที่เก็บ GHDL และ GtkWave เช่น  C:\[ตั่งชื่อไฟล์]\GDHL\bin  , C:\[ตั่งชื่อไฟล์]\gtkwave\bin
 
 ![Software_Setup_0](https://github.com/XACKIES/TA_ENE231_2024/blob/main/Doc/Software_Setup_0.png)
 
